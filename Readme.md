@@ -205,4 +205,6 @@ this.Manager.Queue(new NotificationMessage
 
 ## Development
 
+Run tests: `dotnet test`
+
 Pack NuGet: `dotnet pack Enterwell.Clients.Wpf.Notifications -c Release`

@@ -7,7 +7,7 @@ namespace Enterwell.Clients.Wpf.Notifications.Controls
     /// Hosts the buttons of a notification message.
     /// </summary>
     /// <remarks>
-    /// The default <see cref="ItemsControl"/> automation peer on modern .NET wraps each button in a data item
+    /// The default <see cref="ItemsControl"/> automation peer on .NET and recent .NET Framework versions wraps each button in a data item
     /// that can't be invoked. This control exposes the buttons themselves to UI Automation.
     /// </remarks>
     internal class NotificationMessageButtonsControl : ItemsControl

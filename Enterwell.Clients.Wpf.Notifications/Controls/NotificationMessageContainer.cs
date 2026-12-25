@@ -121,7 +121,7 @@ namespace Enterwell.Clients.Wpf.Notifications.Controls
         }
 
         /// <summary>
-        /// Creates the automation peer. The default <see cref="ItemsControl"/> peer on modern .NET wraps
+        /// Creates the automation peer. The default <see cref="ItemsControl"/> peer on .NET and recent .NET Framework versions wraps
         /// each message in a data item, so the messages are exposed through the visual tree instead.
         /// </summary>
         /// <returns>Returns the automation peer for this control.</returns>
