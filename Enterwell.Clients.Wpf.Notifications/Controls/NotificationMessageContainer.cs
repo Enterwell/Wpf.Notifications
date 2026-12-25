@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Windows;
+using System.Windows.Automation.Peers;
 using System.Windows.Controls;
 
 namespace Enterwell.Clients.Wpf.Notifications.Controls
@@ -117,6 +118,16 @@ namespace Enterwell.Clients.Wpf.Notifications.Controls
         static NotificationMessageContainer()
         {
             DefaultStyleKeyProperty.OverrideMetadata(typeof(NotificationMessageContainer), new FrameworkPropertyMetadata(typeof(NotificationMessageContainer)));
+        }
+
+        /// <summary>
+        /// Creates the automation peer. The default <see cref="ItemsControl"/> peer on .NET and recent .NET Framework versions wraps
+        /// each message in a data item, so the messages are exposed through the visual tree instead.
+        /// </summary>
+        /// <returns>Returns the automation peer for this control.</returns>
+        protected override AutomationPeer OnCreateAutomationPeer()
+        {
+            return new FrameworkElementAutomationPeer(this);
         }
     }
 }

@@ -10,7 +10,7 @@
     Width="900"
     Height="600"
     BorderThickness="0"
-    GlowBrush="Black"
+    GlowColor="Black"
     ResizeMode="CanResizeWithGrip"
     ShowTitleBar="False"
     WindowStartupLocation="CenterScreen"
@@ -24,7 +24,7 @@
         </ResourceDictionary>
     </mahapps:MetroWindow.Resources>
     <mahapps:MetroWindow.WindowButtonCommands>
-        <mahapps:WindowButtonCommands Style="{DynamicResource MahApps.Metro.Styles.WindowButtonCommands.Win10}" />
+        <mahapps:WindowButtonCommands Style="{DynamicResource MahApps.Styles.WindowButtonCommands.Win10}" />
     </mahapps:MetroWindow.WindowButtonCommands>
     <Grid>
         <Grid.ColumnDefinitions>

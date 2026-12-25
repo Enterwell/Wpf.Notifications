@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - Unreleased
+### Added
+- Added .NET 10 and .NET 11 targets, alongside .NET Framework 4.5.1
+- Added a test project
+
+### Changed
+- Projects converted to SDK style; the NuGet package is now created with `dotnet pack`
+- Sample app now runs on .NET 11 with MahApps.Metro 3.0
+
+### Fixed
+- Notification buttons are now exposed to UI Automation (screen readers) as buttons on .NET, and in apps targeting recent .NET Framework versions
+
 ## [1.4.2] - 2018-10-18
 ### Fixed
 - Fixed messages would not dismiss
