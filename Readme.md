@@ -205,4 +205,4 @@ this.Manager.Queue(new NotificationMessage
 
 ## Development
 
-Pack NuGet: `nuget pack -Prop Configuration=Release`
+Pack NuGet: `dotnet pack Enterwell.Clients.Wpf.Notifications -c Release`

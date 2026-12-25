@@ -238,7 +238,7 @@
                             </Grid>
 
                             <!--  Buttons  -->
-                            <ItemsControl
+                            <controls:NotificationMessageButtonsControl
                                 Grid.Row="1"
                                 Grid.Column="2"
                                 HorizontalAlignment="Stretch"
@@ -254,7 +254,7 @@
                                         <Button Content="{Binding Content}" IsEnabled="{Binding IsEnabled}" />
                                     </DataTemplate>
                                 </ItemsControl.ItemTemplate>
-                            </ItemsControl>
+                            </controls:NotificationMessageButtonsControl>
 
                             <!--  Overlay Content  -->
                             <ContentControl
